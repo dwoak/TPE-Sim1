@@ -18,7 +18,8 @@
 # 1. Source R code and load libraries 
 # --------------------------------------------------------------
 
-setwd("C:/Users/tad66240/GSK/TD Statistics Work - statistics/collaboration/eig-estimation/git-repositories/TPE-Sim1/")
+# setwd("C:/Users/tad66240/GSK/TD Statistics Work - statistics/collaboration/eig-estimation/git-repositories/TPE-Sim1/")
+setwd("/Users/davidoakleywork/Documents/GitHub/TPE-Sim1/main")
 rm(list = ls())
 
 starttime = Sys.time()
@@ -38,7 +39,7 @@ for(i in seq_along(r_func_vec)) {
 # 2. Define general simulation study parameters
 # ---------------------------------------------------------------
 
-file_name = "data/dnar_drop_true.csv"
+file_name = "/Users/davidoakleywork/Documents/R Working Directories/1378-0023/dnar_drop_true.csv"
 
 # Simulations and number of subjects 
 n_sim   = 5000
